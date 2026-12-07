@@ -13,23 +13,25 @@
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;1,500;1,700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/site.css?v=20261207n">
 </head>
 <body>
 <header class="topo"><div class="cx">
 <a class="marca" href="index.html" aria-label="DSA, página inicial"><img src="img/logo-negativo.png" alt="DSA Soluções em Agronegócio" width="210" height="79"></a>
-<nav><ul class="menu"><li><a href="index.html">Início</a></li><li><a href="quem-somos.html">Quem somos</a></li><li><a href="solucoes.html">Soluções</a></li><li><a href="contato.html" class="ativo">Contato</a></li><li><a class="bt-fale" href="https://wa.me/5545999692255?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20DSA." target="_blank" rel="noopener">Fale conosco</a></li></ul></nav>
+<nav><ul class="menu"><li><a href="index.html">Início</a></li><li><a href="quem-somos.html">Quem somos</a></li><li><a href="solucoes.html#conteudo">Soluções</a></li><li><a href="contato.html#conteudo" class="ativo">Contato</a></li><li><a class="bt-fale" href="https://wa.me/5545999692255?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20DSA." target="_blank" rel="noopener">Fale conosco</a></li></ul></nav>
 <button class="hamb" aria-label="Abrir o menu" aria-expanded="false"><span></span></button>
 </div></header>
 <main>
-<section class="capa curta">
+<section data-tela="Contato" class="capa curta">
 <div class="slides"><div style="background-image:url(img/daniel-palco.jpg)"></div></div>
 <canvas class="particulas"></canvas>
 <div class="folhas" aria-hidden="true"><div class="giro"><img src="img/simbolo.png" alt=""></div></div>
 <div class="cx"><span class="selo aparece">Contato</span>
 <h1><span class="linha-anim"><span>Vamos <em>conversar</em></span></span></h1>
 <p class="sub aparece t2">Fale direto com os sócios da DSA. Retorno rápido, atenção de verdade.</p></div></section>
-<section><div class="cx">
+<span id="conteudo" class="ancora"></span>
+<section data-tela="Nossa gente" class="galeria" aria-label="Fotos da DSA"><div class="cx gal-tit"><span class="selo">Nossa gente</span><h2 class="titulo">Quem está <em>ao seu lado</em></h2></div><div class="trilho"><figure><img src="img/daniel-palco.jpg" alt="Daniel Brum Goldenberg em palestra" loading="lazy"></figure><figure><img src="img/everton-dsa.jpg" alt="Everton Eilert, sócio-diretor técnico da DSA" loading="lazy"></figure><figure><img src="img/daniel.jpg" alt="Daniel Brum Goldenberg em treinamento" loading="lazy"></figure><figure><img src="img/everton-conversa.jpg" alt="Everton Eilert em atendimento" loading="lazy"></figure><figure><img src="img/daniel-insta.jpg" alt="Daniel Brum Goldenberg em encontro técnico" loading="lazy"></figure><figure><img src="img/everton-evento.jpg" alt="Everton Eilert em evento do setor" loading="lazy"></figure><figure><img src="img/daniel-evento.jpg" alt="Daniel Brum Goldenberg em evento do setor" loading="lazy"></figure><figure><img src="img/everton-socio.jpg" alt="Everton Eilert, sócio da DSA" loading="lazy"></figure><figure><img src="img/daniel-palco.jpg" alt="Daniel Brum Goldenberg em palestra" loading="lazy"></figure><figure><img src="img/everton-dsa.jpg" alt="Everton Eilert, sócio-diretor técnico da DSA" loading="lazy"></figure><figure><img src="img/daniel.jpg" alt="Daniel Brum Goldenberg em treinamento" loading="lazy"></figure><figure><img src="img/everton-conversa.jpg" alt="Everton Eilert em atendimento" loading="lazy"></figure><figure><img src="img/daniel-insta.jpg" alt="Daniel Brum Goldenberg em encontro técnico" loading="lazy"></figure><figure><img src="img/everton-evento.jpg" alt="Everton Eilert em evento do setor" loading="lazy"></figure><figure><img src="img/daniel-evento.jpg" alt="Daniel Brum Goldenberg em evento do setor" loading="lazy"></figure><figure><img src="img/everton-socio.jpg" alt="Everton Eilert, sócio da DSA" loading="lazy"></figure></div></section>
+<section data-tela="Canais"><div class="cx">
 <span class="selo escuro surge">Fale com a DSA</span>
 <h2 class="titulo surge d1">Escolha o <em>seu canal</em></h2>
 <div class="contatos">
@@ -40,7 +42,6 @@
 <a class="contato insta surge d1" href="https://www.instagram.com/dsa_solucoes_em_agronegocio/" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></span><span><small>Instagram</small><strong>@dsa_solucoes_em_agronegocio</strong></span></a>
 <a class="contato lin surge d2" href="https://www.linkedin.com/company/dsa-solucoes-em-agronegocio/" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg></span><span><small>LinkedIn</small><strong>DSA Soluções em Agronegócio</strong></span></a>
 </div></div></section>
-<section class="galeria" aria-label="Fotos da DSA"><div class="trilho"><figure><img src="img/daniel-palco.jpg" alt="Daniel Brum Goldenberg em palestra" loading="lazy"></figure><figure><img src="img/everton-dsa.jpg" alt="Everton Eilert, sócio-diretor técnico da DSA" loading="lazy"></figure><figure><img src="img/daniel.jpg" alt="Daniel Brum Goldenberg em treinamento" loading="lazy"></figure><figure><img src="img/everton-conversa.jpg" alt="Everton Eilert em atendimento" loading="lazy"></figure><figure><img src="img/daniel-insta.jpg" alt="Daniel Brum Goldenberg em encontro técnico" loading="lazy"></figure><figure><img src="img/daniel-palco.jpg" alt="Daniel Brum Goldenberg em palestra" loading="lazy"></figure><figure><img src="img/everton-dsa.jpg" alt="Everton Eilert, sócio-diretor técnico da DSA" loading="lazy"></figure><figure><img src="img/daniel.jpg" alt="Daniel Brum Goldenberg em treinamento" loading="lazy"></figure><figure><img src="img/everton-conversa.jpg" alt="Everton Eilert em atendimento" loading="lazy"></figure><figure><img src="img/daniel-insta.jpg" alt="Daniel Brum Goldenberg em encontro técnico" loading="lazy"></figure></div></section>
 </main>
 <footer class="rodape"><div class="cx">
 <div><img src="img/logo-negativo.png" alt="DSA Soluções em Agronegócio" width="150" height="56">
@@ -124,7 +125,7 @@
   }
 
   // troca de página suave
-  document.querySelectorAll('a[href$=".html"]').forEach(function(l){
+  document.querySelectorAll('a[href$=".html"], a[href*=".html#"]').forEach(function(l){
     l.addEventListener('click', function(e){
       if(e.metaKey || e.ctrlKey || l.target === '_blank') return;
       e.preventDefault(); document.body.classList.add('saindo');
@@ -134,6 +135,74 @@
   window.addEventListener('pageshow', function(){ document.body.classList.remove('saindo'); });
 
   var ano = document.getElementById('ano'); if(ano) ano.textContent = new Date().getFullYear();
+})();
+
+// Site em telas (07/12/2026, pedido do Daniel): no computador cada parte ocupa a tela inteira e troca no clique, sem rolagem
+(function(){
+  var main = document.querySelector('main');
+  var telas = main ? [].slice.call(main.querySelectorAll(':scope > section[data-tela]')) : [];
+  if(telas.length < 2) return;
+  var grande = function(){ return innerWidth >= 1024 && innerHeight >= 560; };
+  if(!grande()) return;
+  var b = document.body, topo = document.querySelector('.topo'), rod = document.querySelector('.rodape');
+  b.classList.add('telas');
+  // a faixa de palavras vai para a segunda tela; o rodapé entra na última
+  var faixa = main.querySelector(':scope > .faixa'); if(faixa) telas[1].insertBefore(faixa, telas[1].firstChild);
+  telas.forEach(function(t){
+    if(t.classList.contains('capa')) return;
+    var w = document.createElement('div'); w.className = 'tela-in';
+    while(t.firstChild) w.appendChild(t.firstChild);
+    t.appendChild(w);
+  });
+  if(rod){ var ult = telas[telas.length - 1]; (ult.querySelector('.tela-in') || ult).appendChild(rod); ult.classList.add('com-rodape'); }
+  // barrinha com o nome de cada tela e as setas
+  var nav = document.createElement('nav'); nav.className = 'tela-nav'; nav.setAttribute('aria-label', 'Partes da página');
+  var seta = function(d){ return '<svg viewBox="0 0 24 24"><path d="' + (d < 0 ? 'M15 5l-7 7 7 7' : 'M9 5l7 7-7 7') + '"/></svg>'; };
+  nav.innerHTML = '<button class="tn-seta" data-d="-1" aria-label="Tela anterior">' + seta(-1) + '</button><ol>' +
+    telas.map(function(t, i){ return '<li><button data-i="' + i + '">' + t.getAttribute('data-tela') + '</button></li>'; }).join('') +
+    '</ol><span class="tn-cont"></span><button class="tn-seta" data-d="1" aria-label="Próxima tela">' + seta(1) + '</button>';
+  b.appendChild(nav);
+  var bts = nav.querySelectorAll('ol button'), cont = nav.querySelector('.tn-cont'), atual = -1, trava = 0;
+  function encaixa(t){
+    var w = t.querySelector('.tela-in'); if(!w) return;
+    w.style.zoom = 1;
+    var livre = innerHeight - 92 - 96, alto = w.scrollHeight;
+    w.style.zoom = alto > livre ? Math.max(.5, livre / alto) : 1;
+  }
+  function vai(i, sem){
+    i = Math.max(0, Math.min(telas.length - 1, i)); if(i === atual) return;
+    var de = atual; atual = i;
+    telas.forEach(function(t, k){ t.classList.toggle('ativa', k === i); t.classList.toggle('antes', k < i); });
+    telas[i].querySelectorAll('.surge, .fio').forEach(function(e){ e.classList.add('visto'); });
+    encaixa(telas[i]);
+    bts.forEach(function(x, k){ x.classList.toggle('on', k === i); x.setAttribute('aria-current', k === i ? 'true' : 'false'); });
+    cont.textContent = String(i + 1).padStart(2, '0') + ' / ' + String(telas.length).padStart(2, '0');
+    nav.querySelector('[data-d="-1"]').disabled = i === 0;
+    nav.querySelector('[data-d="1"]').disabled = i === telas.length - 1;
+    if(topo) topo.classList.toggle('rolou', !telas[i].classList.contains('capa'));
+    if(!sem) history.replaceState(null, '', i ? '#tela-' + (i + 1) : location.pathname);
+  }
+  nav.addEventListener('click', function(e){
+    var x = e.target.closest('button'); if(!x) return;
+    if(x.hasAttribute('data-i')) vai(+x.getAttribute('data-i')); else vai(atual + (+x.getAttribute('data-d')));
+  });
+  addEventListener('keydown', function(e){
+    if(/INPUT|TEXTAREA/.test(document.activeElement.tagName)) return;
+    if(['ArrowDown','ArrowRight','PageDown',' '].indexOf(e.key) > -1){ e.preventDefault(); vai(atual + 1); }
+    if(['ArrowUp','ArrowLeft','PageUp'].indexOf(e.key) > -1){ e.preventDefault(); vai(atual - 1); }
+    if(e.key === 'Home'){ e.preventDefault(); vai(0); } if(e.key === 'End'){ e.preventDefault(); vai(telas.length - 1); }
+  });
+  // a rodinha do mouse também troca de tela, uma por vez
+  addEventListener('wheel', function(e){
+    e.preventDefault(); var agora = Date.now();
+    if(Math.abs(e.deltaY) < 12 || agora < trava) return;
+    trava = agora + 900; vai(atual + (e.deltaY > 0 ? 1 : -1));
+  }, {passive:false});
+  addEventListener('resize', function(){ if(!grande()){ location.reload(); return; } encaixa(telas[atual]); });
+  var h = location.hash, ini = 0, m = h.match(/^#tela-(\d+)$/);
+  if(m) ini = +m[1] - 1; else if(h === '#conteudo') ini = 1;
+  vai(ini, true);
+  if(h === '#conteudo') history.replaceState(null, '', '#tela-2');
 })();
 </script>
 </body>
